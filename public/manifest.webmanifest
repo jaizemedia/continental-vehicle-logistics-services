@@ -1,6 +1,6 @@
 {
-  "name": "Continental Vehicle Logistics Services",
-  "short_name": "CVLS",
+  "name": "VLog Vehicle Logistics",
+  "short_name": "VLog",
   "start_url": "/driver-portal",
   "scope": "/",
   "display": "standalone",

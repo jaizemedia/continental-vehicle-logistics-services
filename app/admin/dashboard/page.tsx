@@ -150,7 +150,7 @@ export default function AdminDashboard() {
             <div className="flex items-center gap-3">
               <Truck className="h-8 w-8" />
               <div>
-                <h1 className="text-xl font-bold">CVLS Admin</h1>
+                <h1 className="text-xl font-bold">VLog Admin</h1>
                 <p className="text-sm text-white/80">Job Management Dashboard</p>
               </div>
             </div>

@@ -3,7 +3,7 @@ import { AuthProvider } from '@/lib/auth-context'
 import { Navbar } from '@/components/navbar'
 
 export const metadata: Metadata = {
-  title: 'Driver Portal | Continental Vehicle Logistics',
+  title: 'Driver Portal | VLog',
   description: 'Driver portal for vehicle collection and delivery forms',
 }
 

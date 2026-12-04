@@ -130,7 +130,7 @@ export default function NewJobPage() {
                     id="jobReference"
                     value={formData.jobReference}
                     onChange={(e) => handleInputChange('jobReference', e.target.value)}
-                    placeholder="CVLS-2024-001"
+                    placeholder="VLOG-2024-001"
                     required
                   />
                 </div>

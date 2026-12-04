@@ -72,7 +72,7 @@ export default function AdminLogin() {
           </div>
           <CardTitle className="text-2xl font-bold">Admin Portal</CardTitle>
           <CardDescription>
-            Continental Vehicle Logistics Services
+            VLog Vehicle Logistics
           </CardDescription>
         </CardHeader>
         <CardContent>

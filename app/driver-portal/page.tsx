@@ -107,7 +107,7 @@ export default function DriverPortalLogin() {
             Driver Portal
           </CardTitle>
           <p className="text-muted-foreground">
-            Continental Vehicle Logistics Services
+            VLog Vehicle Logistics
           </p>
         </CardHeader>
         <CardContent>
