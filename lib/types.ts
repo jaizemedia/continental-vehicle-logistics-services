@@ -8,6 +8,7 @@ export interface Job {
   vehicleColor: string
   chassisNumber: string
   requiredDeliveryDate: string
+  proposedCollectionDate?: string
   
   // Collection details
   collectionAddress: string

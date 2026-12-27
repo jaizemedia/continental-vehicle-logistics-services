@@ -156,8 +156,18 @@ export default function EditJobPage() {
                   />
                 </div>
                 <div>
-                  <Label>Required Delivery Date</Label>
+                  <Label htmlFor="proposedCollectionDate">Proposed Collection Date</Label>
                   <Input
+                    id="proposedCollectionDate"
+                    type="date"
+                    value={formData.proposedCollectionDate || ""}
+                    onChange={(e) => handleInputChange("proposedCollectionDate", e.target.value)}
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="requiredDeliveryDate">Proposed Delivery Date</Label>
+                  <Input
+                    id="requiredDeliveryDate"
                     type="date"
                     value={formData.requiredDeliveryDate || ""}
                     onChange={(e) => handleInputChange("requiredDeliveryDate", e.target.value)}

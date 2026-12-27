@@ -194,14 +194,18 @@ export default function JobDetailPage() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <Label className="text-sm font-medium text-muted-foreground">Job Reference</Label>
                     <p className="text-lg font-semibold">{job.jobReference}</p>
                   </div>
                   <div>
-                    <Label className="text-sm font-medium text-muted-foreground">Delivery Date</Label>
-                    <p className="text-lg">{new Date(job.requiredDeliveryDate).toLocaleDateString()}</p>
+                    <Label className="text-sm font-medium text-muted-foreground">Proposed Collection Date</Label>
+                    <p className="text-lg">{job.proposedCollectionDate || '—'}</p>
+                  </div>
+                  <div>
+                    <Label className="text-sm font-medium text-muted-foreground">Proposed Delivery Date</Label>
+                    <p className="text-lg">{job.requiredDeliveryDate || '—'}</p>
                   </div>
                 </div>
               </CardContent>

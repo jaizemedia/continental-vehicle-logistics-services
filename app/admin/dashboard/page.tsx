@@ -239,7 +239,8 @@ export default function AdminDashboard() {
                       <TableHead>Job Ref</TableHead>
                       <TableHead>Vehicle</TableHead>
                       <TableHead>Registration</TableHead>
-                      <TableHead>Delivery Date</TableHead>
+                      <TableHead>Proposed Collection Date</TableHead>
+                      <TableHead>Proposed Delivery Date</TableHead>
                       <TableHead>Collection</TableHead>
                       <TableHead>Delivery</TableHead>
                       <TableHead className="text-right">Actions</TableHead>
@@ -255,7 +256,8 @@ export default function AdminDashboard() {
                             {job.vehicleRegistration}
                           </span>
                         </TableCell>
-                        <TableCell>{job.requiredDeliveryDate}</TableCell>
+                        <TableCell>{job.proposedCollectionDate || '—'}</TableCell>
+                        <TableCell>{job.requiredDeliveryDate || '—'}</TableCell>
                         <TableCell>{getStatusBadge(job.collectionFormStatus)}</TableCell>
                         <TableCell>{getStatusBadge(job.deliveryFormStatus)}</TableCell>
                         <TableCell className="text-right">

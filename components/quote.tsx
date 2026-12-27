@@ -20,6 +20,8 @@ const steps = [
       { id: "numberPlate", label: "Vehicle Number Plate", placeholder: "e.g. GN-1234-22", icon: Car, type: "text", required: true },
       { id: "pickup", label: "Vehicle Pickup Location", placeholder: "e.g. Accra, Ghana", icon: MapPin, type: "text", required: true },
       { id: "delivery", label: "Delivery Point", placeholder: "e.g. Tema, Ghana", icon: Navigation, type: "text", required: true },
+      { id: "collectionDate", label: "Proposed Collection Date", placeholder: "", icon: MapPin, type: "date", required: true },
+      { id: "deliveryDate", label: "Proposed Delivery Date", placeholder: "", icon: Navigation, type: "date", required: true },
       { id: "carModel", label: "Car Make and Model", placeholder: "e.g. BMW 3 Series", icon: Car, type: "text", required: true },
       { id: "condition", label: "Vehicle Condition", placeholder: "e.g. Running, Non-runner, Damaged", icon: Wrench, type: "text", required: true },
     ],
@@ -65,7 +67,8 @@ export function QuoteForm() {
         vehicleModel: formData.carModel,
         vehicleColor: '',
         chassisNumber: '',
-        requiredDeliveryDate: '',
+        requiredDeliveryDate: formData.deliveryDate,
+        proposedCollectionDate: formData.collectionDate,
         collectionAddress: formData.pickup,
         collectionPostcode: '',
         collectionTelephone: formData.phone,
@@ -182,7 +185,7 @@ export function QuoteForm() {
 
                     return (
                       <div key={field.id} className="flex flex-col gap-1.5">
-                        <label className="text-[11px] font-semibold uppercase tracking-widest text-[#7a9ab0]">
+                        <label htmlFor={field.id} className="text-[11px] font-semibold uppercase tracking-widest text-[#7a9ab0]">
                           {field.label}
                           {field.required && <span className="text-[#0ea5c9] ml-0.5">*</span>}
                         </label>
@@ -215,6 +218,7 @@ export function QuoteForm() {
                               id={field.id}
                               type={field.type}
                               placeholder={field.placeholder}
+                              min={field.type === "date" ? (field.id === "deliveryDate" ? formData.collectionDate || new Date().toLocaleDateString("en-CA") : new Date().toLocaleDateString("en-CA")) : undefined}
                               value={formData[field.id] || ""}
                               required={field.required}
                               onFocus={() => setFocused(field.id)}
